@@ -103,8 +103,8 @@ export const testimonials = [
     rating: 5,
   },
   {
-    name: "Michael Chen",
-    role: "Freelance Designer",
+    name: "Likhith Pasupuleti",
+    role: "Full Stack Developer",
     company: "Self-employed",
     image: "https://randomuser.me/api/portraits/men/46.jpg",
     quote:
